@@ -27,7 +27,7 @@ Presentation: <a href="" target="_blank">[PDF]</a>.
 
 <li> A. Andrade, P. Acimovic, W. Su, S. Mahar, A. Kokolis, A. Dhanotia, <b>J. Stojkovic</b>. (November 2026). "Fidelio: Agentic AI Framework for Synthesizing Microarchitecture-Faithful Datacenter Benchmarks". <i>To Appear In Proceedings of the 59th International Symposium on Microarchitecture (MICRO)</i>.
 Paper: <a href="../files/Fidelio_MICRO_CameraReady_Final.pdf" target="_blank">[PDF]</a>.
-Presentation: <a href="" target="_blank">[PDF]</a>.
+Presentation: <a href="../files/fidelio_micro.pdf" target="_blank">[PDF]</a>.
 </li>
 
 <li> M. Kim, D. Yoon, <b>J. Stojkovic</b>, G. Zuo, J. Lim, H. Jagannati, Z. Shu, S. Kanaujia. (November 2026). "Power Roofline". <i>To Appear In Proceedings of the 59th International Symposium on Microarchitecture (MICRO)</i>.
