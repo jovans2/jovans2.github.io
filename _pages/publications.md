@@ -172,7 +172,27 @@ Paper: <a href="../files/TELFOR_Camera.pdf" target="_blank">[PDF]</a>
 <ol reversed>
 
 <li>
-<b>J. Stojkovic</b>, C. Zhang, Í. Goiri, R. Bianchini. (September 2025). &quot;Rearchitecting Datacenter Lifecycle for AI: A TCO-Driven Framework&quot;. <i>CoRR, vol. abs/2509.26534</i>. Paper: <a href="https://arxiv.org/abs/2509.26534" target="_blank">[PDF]</a>
+Q. Lin, V. Arun, <b>J. Stojkovic</b>. (December 2026). &quot;Idunn: Closing the Gap Between Resource Controllers and the Real Systems They Control&quot;. <i>CoRR, vol. abs/2612.13934</i>. Paper: <a href="https://arxiv.org/abs/2612.13934" target="_blank">[PDF]</a>
+</li>
+
+<li>
+P. Liu, <b>J. Stojkovic</b>. (December 2026). &quot;Lodger: Cutting the Memory Management Overhead of Shared Virtual Addressing&quot;. <i>CoRR, vol. abs/2612.14113</i>. Paper: <a href="https://arxiv.org/abs/2612.14113v1" target="_blank">[PDF]</a>
+</li>
+
+<li>
+P. Liu, A. Jain, G. Gerogiannis, V. Dadu, P. Ranganathan, <b>J. Stojkovic</b>. (November 2026). &quot;Lodestone: Automated Semantic Discovery of Datacenter Hardware Specialization&quot;. <i>CoRR, vol. abs/2611.23663</i>. Paper: <a href="https://arxiv.org/abs/2611.23663v1" target="_blank">[PDF]</a>
+</li>
+
+<li>
+Y. K. Can, P. Patel, N. Gholkar, H. Maruf, A. Kokolis, <b>J. Stojkovic</b>. (November 2026). &quot;Ambar: Memory Management for Agentic AI Sandboxes at Scale&quot;. <i>CoRR, vol. abs/2611.35212</i>. Paper: <a href="https://arxiv.org/abs/2611.35212" target="_blank">[PDF]</a>
+</li>
+
+<li>
+J. Yang, P. Liu, C. Zhang, <b>J. Stojkovic</b>. (August 2026). &quot;Architectural Implications of Agentic AI Workflows&quot;. <i>CoRR, vol. abs/2608.04458</i>. Paper: <a href="https://arxiv.org/abs/2608.04458" target="_blank">[PDF]</a>
+</li>
+
+<li>
+Q. Lin, C. Zhang, Í. Goiri, A. Akella, R. Bianchini, <b>J. Stojkovic</b>. (August 2026). &quot;AtumAI: A Principled Framework for Agentic Generation of Datacenter Control-Plane Policies&quot;. <i>CoRR, vol. abs/2608.02569</i>. Paper: <a href="https://arxiv.org/abs/2608.02569" target="_blank">[PDF]</a>
 </li>
 
 </ol>
@@ -181,6 +201,10 @@ Paper: <a href="../files/TELFOR_Camera.pdf" target="_blank">[PDF]</a>
 ## Preprints
 
 <ol reversed>
+
+<li>
+<b>J. Stojkovic</b>, C. Zhang, Í. Goiri, R. Bianchini. (September 2025). &quot;Rearchitecting Datacenter Lifecycle for AI: A TCO-Driven Framework&quot;. <i>CoRR, vol. abs/2509.26534</i>. Paper: <a href="https://arxiv.org/abs/2509.26534" target="_blank">[PDF]</a>
+</li>
 
 <li>
 N. Iliakopoulou, <b>J. Stojkovic</b>, C. Alverti, T. Xu, H. Franke, J. Torrellas. (November 2024). &quot;Chameleon: Adaptive Caching and Scheduling for Many-Adapter LLM Inference Environments&quot;. <i>CoRR, vol. abs/2411.17741 </i>. Paper: <a href="https://arxiv.org/abs/2411.17741" target="_blank">[PDF]</a>
