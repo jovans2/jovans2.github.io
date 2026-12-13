@@ -53,7 +53,7 @@ Presentation: <a href="../files/dorado_presentation.pdf" target="_blank">[PDF]</
 
 <li> A. Cho, <b>J. Stojkovic</b>, L. Piga, A. Dhanotia, S. Sajal, G. Zuo, K. Malladi, D. Akers, K. Subramanian, S. Kanaujia, A. Daglis. (June 2026). "Power Sloshing in Compound Servers for Large-Scale AI Inference Workloads". <i>In Proceedings of the 53rd International Symposium on Computer Architecture (ISCA)</i>.
 Paper: <a href="../files/power_sloshing_isca_camera_ready.pdf" target="_blank">[PDF]</a>.
-Presentation: <a href="" target="_blank">[PDF]</a>.
+Presentation: <a href="../files/power_sloshing_pres.pdf" target="_blank">[PDF]</a>.
 </li>
 
 <li> N. Gholkar, <b>J. Stojkovic</b>, H. Maruf, G. Price, P. Chauhan, H. Patel, C. Van Goethem, K. Vemuri, K. Malwankar, K. Sriadibhatla, K. Subramanian, S. Kanaujia, C. Tang, A. Dhanotia. (June 2026). "Vistara: Making CXL Real—Full Path from ASIC Design and OS Support to Hyperscale Deployment". <i>In Proceedings of the 53rd International Symposium on Computer Architecture (ISCA)</i>.
